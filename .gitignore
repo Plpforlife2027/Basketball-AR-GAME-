@@ -1,0 +1,21 @@
+# Unity makes these again
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.slnx
+*.apk
+*.aab
+
+# Asset Store packs: their license doesn't allow sharing them (see the README)
+/Assets/MarpaStudio/
+/Assets/MarpaStudio.meta
+/Assets/TierrasDeRol/
+/Assets/TierrasDeRol.meta
+/Assets/MarioParadiso/
+/Assets/MarioParadiso.meta

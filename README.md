@@ -34,9 +34,19 @@ dark background.*
 
 ## Try it
 
-1. Open the project in **Unity 6000.3** (6.3 LTS).
-2. Open `Assets/Scenes/LEBRONNNNNGAME.unity`.
-3. Press Play and hold and release the space bar, or build it for an Android phone
+The models come from free Unity Asset Store packs, which I can't share here.
+Without them the project opens, but those objects are missing.
+
+1. On the Asset Store, add these to your assets:
+   [BasketBall stadium Environment](https://assetstore.unity.com/packages/slug/328984),
+   [BasketballRing](https://assetstore.unity.com/packages/slug/297800) and
+   [Basketball Realistic](https://assetstore.unity.com/packages/slug/313677).
+2. Open the project in **Unity 6000.3** (6.3 LTS). In **Window > Package Manager >
+   My Assets**, download and import each one. They land in the folders the scene
+   expects.
+3. If anything is pink, run **Window > Rendering > Render Pipeline Converter**.
+4. Open `Assets/Scenes/LEBRONNNNNGAME.unity`.
+5. Press Play and hold and release the space bar, or build it for an Android phone
    with ARCore.
 
 ## What I'd do next
@@ -49,6 +59,6 @@ dark background.*
 
 ## Credits
 
-The code linked above is mine. The project started from Unity's Mobile AR template
-and uses [AR Foundation](https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@6.5/manual/index.html).
+The code linked above is mine. The sounds and the "MISS!" card were made for this
+project. It started from Unity's Mobile AR template and uses [AR Foundation](https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@6.5/manual/index.html).
 The hoop, court and ball models are by MarioParadiso, MarpaStudio and TierrasDeRol.
